@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: savage-tech-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: SESSION_ID
+        sync: false

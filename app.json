@@ -3,10 +3,15 @@
   "description": "Advanced WhatsApp bot with anti‑link, economy, anime, games, and more",
   "repository": "https://github.com/tysavage163/Savage-Tech",
   "logo": "https://files.catbox.moe/7ipa9d.jpg",
-  "keywords": ["whatsapp", "bot", "baileys", "savage"],
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "savage"
+  ],
   "env": {
     "SESSION_ID": {
-      "description": "Your WhatsApp session ID (base64 encoded creds.json)",
+      "description": "Paste your Savage Tech Session ID here (Starts with Savage~ or ;;;)",
       "required": true
     }
   },

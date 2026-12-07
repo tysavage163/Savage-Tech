@@ -108,3 +108,14 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1500&color=00FFFF&center=true&vCenter=true&width=800&height=80&lines=Keep+it+simple,+make+it+powerful." alt="Typing SVG" />
   </a>
 </p>
+
+
+## SAVAGE PULSE integration
+
+The bot can automatically register its WhatsApp account profile name in the SAVAGE PULSE monitoring dashboard. Configure these environment variables on the bot's hosting service:
+
+- `SAVAGE_PULSE_URL`: public URL of the SAVAGE PULSE service.
+- `SAVAGE_PULSE_ADMIN_KEY`: same value as SAVAGE PULSE's `PULSE_ADMIN_KEY`.
+- `SAVAGE_PULSE_APP_URL`: optional public root URL of this bot service. Render, Koyeb, Railway, Fly, and Heroku public-domain variables are detected when available.
+
+The bridge reads the WhatsApp profile name from the same Baileys account/contact fields used by the bot's existing push-name resolver. It reports the name when the account connects and when account/contact identity updates. A stable source identifier prevents reconnects from creating duplicate dashboard entries.

@@ -117,16 +117,22 @@ When the bot starts without saved session credentials, it displays this menu:
 You can choose either option:
 
 **Option 1 — Pair with Phone Number**
-1. Enter `1` and press Enter.
-2. Enter the phone number for the WhatsApp account you are pairing, then press Enter.
-3. The bot will generate a pairing code. Copy that code.
-4. On your phone, open WhatsApp and go to **Settings → Linked Devices → Link a Device → Link with phone number instead**.
-5. Enter the pairing code you copied. Once linking succeeds, the bot will continue starting and connect to WhatsApp.
+1. Type `1` and press Enter.
+2. Enter the phone number of the WhatsApp account you want to link, then press Enter.
+3. Wait for Savage Tech to generate a pairing code, then copy the code.
+4. On that WhatsApp account, open **Settings → Linked Devices → Link a Device → Link with phone number instead**.
+5. Enter the pairing code. After WhatsApp successfully links the device, return to Termux; Savage Tech will continue connecting and start up.
 
 **Option 2 — Authenticate via Session ID**
-1. Enter `2` and press Enter.
-2. Follow the prompt to provide your valid Savage Tech session ID.
-3. Once the session is accepted, the bot will continue starting and connect to WhatsApp.
+1. Type `2` and press Enter.
+2. When prompted, paste your valid Savage Tech session ID and press Enter.
+3. Savage Tech will authenticate with that session and continue starting.
+
+**The startup command is always:**
+```bash
+node index.js
+```
+Do not use `npm start` for this guide.
 
 Keep pairing codes and session IDs private. Never show them in your tutorial recording or share them with anyone. Only pair a WhatsApp account you own or are authorized to manage.
 

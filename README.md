@@ -132,7 +132,6 @@ You can choose either option:
 ```bash
 node index.js
 ```
-Do not use `npm start` for this guide.
 
 Keep pairing codes and session IDs private. Never show them in your tutorial recording or share them with anyone. Only pair a WhatsApp account you own or are authorized to manage.
 

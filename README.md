@@ -63,7 +63,7 @@ You can install and run SΛVΛGΞ-TECH directly on Android using Termux. No root
 
 **Requirements**
 - Install Termux from a trusted source such as F-Droid or the official Termux GitHub releases.
-- Use a Node.js version that satisfies the project's requirement: **Node.js 20.19.0 or newer**.
+- Node.js **20.19.0 or newer**.
 - A stable internet connection.
 
 **1. Update Termux and install the required tools**
@@ -82,7 +82,7 @@ node --version
 npm --version
 ```
 
-Make sure Node.js is **v20.19.0 or newer**. If your installed version is older, update Termux packages before continuing.
+Make sure Node.js is **v20.19.0 or newer**.
 
 **3. Clone the repository and enter the project folder**
 
@@ -97,7 +97,7 @@ cd Savage-Tech
 npm install
 ```
 
-Wait for npm to finish installing the packages.
+Wait for the installation to finish.
 
 **5. Start SΛVΛGΞ-TECH**
 
@@ -105,21 +105,32 @@ Wait for npm to finish installing the packages.
 node index.js
 ```
 
-The project's start command is also available as:
+**Important: Choose how you want to connect**
 
-```bash
-npm start
+When the bot starts without saved session credentials, it displays this menu:
+
+```text
+1. Pair with Phone Number
+2. Authenticate via Session ID
 ```
 
-**Session setup:** The bot needs a valid session ID to connect to WhatsApp. Use one of the official pairing pages below. In the project directory, open the `.env` file with `nano .env` (if it does not exist, this creates it), then add your own session ID in this format:
+You can choose either option:
 
-```env
-SESSION_ID=your_base64_session_here
-```
+**Option 1 — Pair with Phone Number**
+1. Enter `1` and press Enter.
+2. Enter the phone number for the WhatsApp account you are pairing, then press Enter.
+3. The bot will generate a pairing code. Copy that code.
+4. On your phone, open WhatsApp and go to **Settings → Linked Devices → Link a Device → Link with phone number instead**.
+5. Enter the pairing code you copied. Once linking succeeds, the bot will continue starting and connect to WhatsApp.
 
-Keep your session ID private. Do not post it in videos, screenshots, chats, or public repositories. Only connect a WhatsApp account that you own or are authorized to manage.
+**Option 2 — Authenticate via Session ID**
+1. Enter `2` and press Enter.
+2. Follow the prompt to provide your valid Savage Tech session ID.
+3. Once the session is accepted, the bot will continue starting and connect to WhatsApp.
 
-**To start the bot again later**, open Termux and run:
+Keep pairing codes and session IDs private. Never show them in your tutorial recording or share them with anyone. Only pair a WhatsApp account you own or are authorized to manage.
+
+**To start the bot again later**, open Termux, return to the project directory, and run the startup command:
 
 ```bash
 cd Savage-Tech

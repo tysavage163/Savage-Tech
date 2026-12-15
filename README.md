@@ -111,7 +111,7 @@ The project's start command is also available as:
 npm start
 ```
 
-**Session setup:** The bot needs a valid session ID to connect to WhatsApp. Use one of the official pairing pages below, then add your own session ID to the `.env` file in the project directory in this format:
+**Session setup:** The bot needs a valid session ID to connect to WhatsApp. Use one of the official pairing pages below. In the project directory, open the `.env` file with `nano .env` (if it does not exist, this creates it), then add your own session ID in this format:
 
 ```env
 SESSION_ID=your_base64_session_here

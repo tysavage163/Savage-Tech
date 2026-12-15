@@ -57,6 +57,77 @@
 
 ---
 
+### 📱 RUN SΛVΛGΞ-TECH ON TERMUX
+
+You can install and run SΛVΛGΞ-TECH directly on Android using Termux. No root access is required.
+
+**Requirements**
+- Install Termux from a trusted source such as F-Droid or the official Termux GitHub releases.
+- Use a Node.js version that satisfies the project's requirement: **Node.js 20.19.0 or newer**.
+- A stable internet connection.
+
+**1. Update Termux and install the required tools**
+
+Open Termux and run:
+
+```bash
+pkg update && pkg upgrade -y
+pkg install git nodejs -y
+```
+
+**2. Check Node.js and npm versions**
+
+```bash
+node --version
+npm --version
+```
+
+Make sure Node.js is **v20.19.0 or newer**. If your installed version is older, update Termux packages before continuing.
+
+**3. Clone the repository and enter the project folder**
+
+```bash
+git clone https://github.com/tysavage163/Savage-Tech.git
+cd Savage-Tech
+```
+
+**4. Install the bot's dependencies**
+
+```bash
+npm install
+```
+
+Wait for npm to finish installing the packages.
+
+**5. Start SΛVΛGΞ-TECH**
+
+```bash
+node index.js
+```
+
+The project's start command is also available as:
+
+```bash
+npm start
+```
+
+**Session setup:** The bot needs a valid session ID to connect to WhatsApp. Use one of the official pairing pages below, then add your own session ID to the `.env` file in the project directory in this format:
+
+```env
+SESSION_ID=your_base64_session_here
+```
+
+Keep your session ID private. Do not post it in videos, screenshots, chats, or public repositories. Only connect a WhatsApp account that you own or are authorized to manage.
+
+**To start the bot again later**, open Termux and run:
+
+```bash
+cd Savage-Tech
+node index.js
+```
+
+---
+
 ### 🔑 SESSION PAIRING
 <p align="center">
   <a href="https://savage-tech-pair-1.onrender.com">

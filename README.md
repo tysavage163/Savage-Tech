@@ -27,7 +27,7 @@
     <img src="https://img.shields.io/badge/RENDER_DEPLOY-0A6EBD?style=for-the-badge&logo=render&logoColor=white" alt="Render Deploy">
   </a>
   <a href="https://heroku.com/deploy?template=https://github.com/tysavage163/Savage-Tech">
-    <img src="https://img.shields.io/badge/HEROKU_DEPLOY-7C2AE8?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku Deploy">
+    <img src="https://img.shields.io/badge/HEROKU_DEPLOY-5A1BA9?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku Deploy">
   </a>
   <a href="https://app.koyeb.com/deploy?type=git&repository=github.com/tysavage163/Savage-Tech&branch=main">
     <img src="https://img.shields.io/badge/KOYEB_DEPLOY-2D7D3A?style=for-the-badge&logo=koyeb&logoColor=white" alt="Koyeb Deploy">
@@ -36,12 +36,12 @@
     <img src="https://img.shields.io/badge/RAILWAY_DEPLOY-000000?style=for-the-badge&logo=railway&logoColor=white" alt="Deploy on Railway">
   </a>
   <a href="https://katabump.com">
-    <img src="https://img.shields.io/badge/🚀_KATABUMP_DEPLOY-E85D04?style=for-the-badge&logo=rocket&logoColor=white" alt="Katabump Deploy">
+    <img src="https://img.shields.io/badge/KATABUMP_DEPLOY-E85D04?style=for-the-badge&logo=https%3A%2F%2Fkatabump.com%2Fassets%2Fimages%2Flogo-icon-crop.svg&logoColor=white" alt="Katabump Deploy">
   </a>
 </p>
 <p align="center">
   <a href="https://bot-hosting.net">
-    <img src="https://img.shields.io/badge/DEPLOY_ON_BOT‑HOSTING.NET-000000?style=for-the-badge&logo=server&logoColor=white" alt="Bot-Hosting.net Deploy">
+    <img src="https://img.shields.io/badge/BOT_HOSTING_NET_DEPLOY-2878C8?style=for-the-badge&logo=https%3A%2F%2Fbot-hosting.net%2Ffavicon.ico&logoColor=white" alt="Bot-Hosting.net Deploy">
   </a>
 </p>
 

@@ -32,6 +32,9 @@
   <a href="https://app.koyeb.com/deploy?type=git&repository=github.com/tysavage163/Savage-Tech&branch=main">
     <img src="https://img.shields.io/badge/KOYEB_DEPLOY-2D7D3A?style=for-the-badge&logo=koyeb&logoColor=white" alt="Koyeb Deploy">
   </a>
+  <a href="https://railway.com/new">
+    <img src="https://img.shields.io/badge/RAILWAY_DEPLOY-000000?style=for-the-badge&logo=railway&logoColor=white" alt="Deploy on Railway">
+  </a>
   <a href="https://katabump.com">
     <img src="https://img.shields.io/badge/🚀_KATABUMP_DEPLOY-E85D04?style=for-the-badge&logo=rocket&logoColor=white" alt="Katabump Deploy">
   </a>
@@ -41,6 +44,34 @@
     <img src="https://img.shields.io/badge/DEPLOY_ON_BOT‑HOSTING.NET-000000?style=for-the-badge&logo=server&logoColor=white" alt="Bot-Hosting.net Deploy">
   </a>
 </p>
+
+---
+
+### 🎥 SΛVΛGΞ-TECH TUTORIALS
+
+<p align="center">
+  <a href="https://youtube.com/shorts/Bcb_AF5XPXc">
+    <img src="https://img.shields.io/badge/WHATSAPP_PAIRING-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="WhatsApp Pairing Tutorial">
+  </a>
+</p>
+<p align="center">
+  <a href="https://youtu.be/ZEvkQWrdoGQ">
+    <img src="https://img.shields.io/badge/BOT_HOSTING_NET-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Bot Hosting Net Tutorial">
+  </a>
+  <a href="https://youtu.be/OoYrrsey8ko">
+    <img src="https://img.shields.io/badge/KATABUMP-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Katabump Tutorial">
+  </a>
+</p>
+<p align="center">
+  <a href="https://youtu.be/5njKEgMU_2Q">
+    <img src="https://img.shields.io/badge/RENDER-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Render Tutorial">
+  </a>
+  <a href="https://youtu.be/TUQUN2R_K0g">
+    <img src="https://img.shields.io/badge/RAILWAY-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Railway Tutorial">
+  </a>
+</p>
+
+> **Tip:** Complete the WhatsApp pairing tutorial first, then choose a hosting tutorial for your preferred platform.
 
 ---
 

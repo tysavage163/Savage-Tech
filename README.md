@@ -22,23 +22,22 @@
 ---
 
 ### 🚀 DEPLOY SΛVΛGΞ-TECH
+
 <p align="center">
-  <a href="https://dashboard.render.com/web/new">
-    <img src="https://img.shields.io/badge/RENDER_DEPLOY-0A6EBD?style=for-the-badge&logo=render&logoColor=white" alt="Render Deploy">
-  </a>
-  <a href="https://heroku.com/deploy?template=https://github.com/tysavage163/Savage-Tech">
-    <img src="https://img.shields.io/badge/HEROKU_DEPLOY-7C2AE8?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku Deploy">
-  </a>
-  <a href="https://app.koyeb.com/deploy?type=git&repository=github.com/tysavage163/Savage-Tech&branch=main">
-    <img src="https://img.shields.io/badge/KOYEB_DEPLOY-2D7D3A?style=for-the-badge&logo=koyeb&logoColor=white" alt="Koyeb Deploy">
-  </a>
-  <a href="https://katabump.com">
-    <img src="https://img.shields.io/badge/🚀_KATABUMP_DEPLOY-E85D04?style=for-the-badge&logo=rocket&logoColor=white" alt="Katabump Deploy">
+  <a href="https://tysavage163.github.io/Savage-Tech/">
+    <img src="https://img.shields.io/badge/OPEN_DEPLOYMENT_GATEWAY-7C4DFF?style=for-the-badge&logo=github&logoColor=white" alt="Open Savage Tech Deployment Gateway">
   </a>
 </p>
+
+> **Fork verification is required before deployment.** Open the gateway, enter the GitHub username that owns your public Savage-Tech fork, and verify it to unlock the hosting platforms and their tutorials.
+
+---
+
+### 🎥 WHATSAPP PAIRING TUTORIAL
+
 <p align="center">
-  <a href="https://bot-hosting.net">
-    <img src="https://img.shields.io/badge/DEPLOY_ON_BOT‑HOSTING.NET-000000?style=for-the-badge&logo=server&logoColor=white" alt="Bot-Hosting.net Deploy">
+  <a href="https://youtube.com/shorts/Bcb_AF5XPXc">
+    <img src="https://img.shields.io/badge/WATCH_PAIRING_TUTORIAL-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="WhatsApp Pairing Tutorial">
   </a>
 </p>
 
@@ -54,6 +53,93 @@
 > 3. **Restart the bot.** It will now read the session and connect to WhatsApp.  
 > 
 > *If you skip step 2, the bot will keep stopping after each start because it waits for a valid session. No worries – just follow the two steps and you're good to go!* ✅
+
+---
+
+### 📱 RUN SΛVΛGΞ-TECH ON TERMUX
+
+You can install and run SΛVΛGΞ-TECH directly on Android using Termux. No root access is required.
+
+**Requirements**
+- Install Termux from a trusted source such as F-Droid or the official Termux GitHub releases.
+- Node.js **20.19.0 or newer**.
+- A stable internet connection.
+
+**1. Update Termux and install the required tools**
+
+Open Termux and run:
+
+```bash
+pkg update && pkg upgrade -y
+pkg install git nodejs -y
+```
+
+**2. Check Node.js and npm versions**
+
+```bash
+node --version
+npm --version
+```
+
+Make sure Node.js is **v20.19.0 or newer**.
+
+**3. Clone the repository and enter the project folder**
+
+```bash
+git clone https://github.com/tysavage163/Savage-Tech.git
+cd Savage-Tech
+```
+
+**4. Install the bot's dependencies**
+
+```bash
+npm install
+```
+
+Wait for the installation to finish.
+
+**5. Start SΛVΛGΞ-TECH**
+
+```bash
+node index.js
+```
+
+**Important: Choose how you want to connect**
+
+When the bot starts without saved session credentials, it displays this menu:
+
+```text
+1. Pair with Phone Number
+2. Authenticate via Session ID
+```
+
+You can choose either option:
+
+**Option 1 — Pair with Phone Number**
+1. Type `1` and press Enter.
+2. Enter the phone number of the WhatsApp account you want to link, then press Enter.
+3. Wait for Savage Tech to generate a pairing code, then copy the code.
+4. On that WhatsApp account, open **Settings → Linked Devices → Link a Device → Link with phone number instead**.
+5. Enter the pairing code. After WhatsApp successfully links the device, return to Termux; Savage Tech will continue connecting and start up.
+
+**Option 2 — Authenticate via Session ID**
+1. Type `2` and press Enter.
+2. When prompted, paste your valid Savage Tech session ID and press Enter.
+3. Savage Tech will authenticate with that session and continue starting.
+
+**The startup command is always:**
+```bash
+node index.js
+```
+
+Keep pairing codes and session IDs private. Never show them in your tutorial recording or share them with anyone. Only pair a WhatsApp account you own or are authorized to manage.
+
+**To start the bot again later**, open Termux, return to the project directory, and run the startup command:
+
+```bash
+cd Savage-Tech
+node index.js
+```
 
 ---
 
